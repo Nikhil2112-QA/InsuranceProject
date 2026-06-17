@@ -1,0 +1,226 @@
+2026-06-10 12:20:51 [main] INFO  TestCases.TC_001_NewUserRegistration - ******Starting Test Case****** 
+2026-06-10 12:20:54 [main] INFO  TestCases.TC_001_NewUserRegistration - ******Click on Register button****** 
+2026-06-10 12:20:54 [main] INFO  TestCases.TC_001_NewUserRegistration - ******Select Suitable Title****** 
+2026-06-10 12:20:57 [main] INFO  TestCases.TC_001_NewUserRegistration - ******Click on New create user****** 
+2026-06-10 12:20:57 [main] INFO  TestCases.TC_001_NewUserRegistration - ******Verify Title ****** 
+2026-06-10 12:20:57 [main] INFO  TestCases.TC_001_NewUserRegistration - ******Verify Url****** 
+2026-06-10 12:58:39 [main] INFO  TestCases.TC_001_NewUserRegistration - ******Starting Test Case****** 
+2026-06-10 12:58:43 [main] INFO  TestCases.TC_001_NewUserRegistration - ******Click on Register button****** 
+2026-06-10 12:58:43 [main] INFO  TestCases.TC_001_NewUserRegistration - ******Select Suitable Title****** 
+2026-06-10 12:58:47 [main] INFO  TestCases.TC_001_NewUserRegistration - ******Click on New create user****** 
+2026-06-10 12:58:47 [main] INFO  TestCases.TC_001_NewUserRegistration - ******Verify Title ****** 
+2026-06-10 12:58:47 [main] INFO  TestCases.TC_001_NewUserRegistration - ******Verify Url****** 
+2026-06-10 13:00:48 [main] INFO  TestCases.TC_001_NewUserRegistration - ******Starting Test Case****** 
+2026-06-10 13:00:49 [main] INFO  TestCases.TC_001_NewUserRegistration - ******Click on Register button****** 
+2026-06-10 13:00:50 [main] INFO  TestCases.TC_001_NewUserRegistration - ******Select Suitable Title****** 
+2026-06-10 13:00:56 [main] INFO  TestCases.TC_001_NewUserRegistration - ******Click on New create user****** 
+2026-06-10 13:00:56 [main] INFO  TestCases.TC_001_NewUserRegistration - ******Verify Title ****** 
+2026-06-10 13:00:57 [main] INFO  TestCases.TC_001_NewUserRegistration - ******Verify Url****** 
+2026-06-10 13:03:07 [main] INFO  TestCases.TC_001_NewUserRegistration - ******Starting Test Case****** 
+2026-06-10 13:03:11 [main] INFO  TestCases.TC_001_NewUserRegistration - ******Click on Register button****** 
+2026-06-10 13:03:11 [main] INFO  TestCases.TC_001_NewUserRegistration - ******Select Suitable Title****** 
+2026-06-10 13:03:12 [main] ERROR TestCases.TC_001_NewUserRegistration - *****Test Failed******
+2026-06-10 13:03:12 [main] INFO  TestCases.TC_001_NewUserRegistration - ******Verify Title ****** 
+2026-06-10 13:03:12 [main] INFO  TestCases.TC_001_NewUserRegistration - ******Verify Url****** 
+2026-06-10 13:07:11 [main] INFO  TestCases.TC_001_NewUserRegistration - ******Starting Test Case****** 
+2026-06-10 13:07:12 [main] INFO  TestCases.TC_001_NewUserRegistration - ******Click on Register button****** 
+2026-06-10 13:07:12 [main] INFO  TestCases.TC_001_NewUserRegistration - ******Select Suitable Title****** 
+2026-06-10 13:07:13 [main] ERROR TestCases.TC_001_NewUserRegistration - *****Test Failed******
+2026-06-10 13:07:13 [main] INFO  TestCases.TC_001_NewUserRegistration - ******Verify Title ****** 
+2026-06-10 13:07:13 [main] INFO  TestCases.TC_001_NewUserRegistration - ******Verify Url****** 
+2026-06-10 14:18:39 [main] INFO  TestCases.TC_001_NewUserRegistration - ******Starting Test Case****** 
+2026-06-10 14:18:47 [main] INFO  TestCases.TC_001_NewUserRegistration - ******Click on Register button****** 
+2026-06-10 14:18:47 [main] INFO  TestCases.TC_001_NewUserRegistration - ******Select Suitable Title****** 
+2026-06-10 14:18:52 [main] INFO  TestCases.TC_001_NewUserRegistration - ******Click on New create user****** 
+2026-06-10 14:18:52 [main] INFO  TestCases.TC_001_NewUserRegistration - ******Verify Title ****** 
+2026-06-10 14:18:52 [main] INFO  TestCases.TC_001_NewUserRegistration - ******Verify Url****** 
+2026-06-10 14:28:37 [main] INFO  TestCases.TC_001_NewUserRegistration - ******Starting Test Case****** 
+2026-06-10 14:28:38 [main] ERROR TestCases.TC_001_NewUserRegistration - *****Test Failed******
+2026-06-10 14:28:38 [main] INFO  TestCases.TC_001_NewUserRegistration - ******Verify Title ****** 
+2026-06-10 14:28:38 [main] INFO  TestCases.TC_001_NewUserRegistration - ******Verify Url****** 
+2026-06-10 14:29:10 [main] INFO  TestCases.TC_001_NewUserRegistration - ******Starting Test Case****** 
+2026-06-10 14:29:10 [main] ERROR TestCases.TC_001_NewUserRegistration - *****Test Failed******
+2026-06-10 14:29:10 [main] INFO  TestCases.TC_001_NewUserRegistration - ******Verify Title ****** 
+2026-06-10 14:29:10 [main] INFO  TestCases.TC_001_NewUserRegistration - ******Verify Url****** 
+2026-06-10 14:30:50 [main] INFO  TestCases.TC_001_NewUserRegistration - ******Starting Test Case****** 
+2026-06-10 14:30:50 [main] ERROR TestCases.TC_001_NewUserRegistration - *****Test Failed******
+2026-06-10 14:30:51 [main] INFO  TestCases.TC_001_NewUserRegistration - ******Verify Title ****** 
+2026-06-10 14:30:51 [main] INFO  TestCases.TC_001_NewUserRegistration - ******Verify Url****** 
+2026-06-10 14:34:14 [main] INFO  TestCases.TC_001_NewUserRegistration - ******Starting Test Case****** 
+2026-06-10 14:34:16 [main] INFO  TestCases.TC_001_NewUserRegistration - ******Click on Register button****** 
+2026-06-10 14:34:16 [main] INFO  TestCases.TC_001_NewUserRegistration - ******Select Suitable Title****** 
+2026-06-10 14:34:24 [main] INFO  TestCases.TC_001_NewUserRegistration - ******Click on New create user****** 
+2026-06-10 14:34:24 [main] INFO  TestCases.TC_001_NewUserRegistration - ******Verify Title ****** 
+2026-06-10 14:34:24 [main] INFO  TestCases.TC_001_NewUserRegistration - ******Verify Url****** 
+2026-06-10 19:58:06 [TestNG-tests-2] INFO  TestCases.TC_001_NewUserRegistration - ******Starting Test Case****** 
+2026-06-10 19:58:07 [TestNG-tests-2] INFO  TestCases.TC_001_NewUserRegistration - ******Click on Register button****** 
+2026-06-10 19:58:07 [TestNG-tests-2] INFO  TestCases.TC_001_NewUserRegistration - ******Select Suitable Title****** 
+2026-06-10 19:58:12 [TestNG-tests-2] INFO  TestCases.TC_001_NewUserRegistration - ******Click on New create user****** 
+2026-06-10 19:58:12 [TestNG-tests-2] INFO  TestCases.TC_001_NewUserRegistration - ******Verify Title ****** 
+2026-06-10 19:58:12 [TestNG-tests-2] INFO  TestCases.TC_001_NewUserRegistration - ******Verify Url****** 
+2026-06-10 19:58:13 [TestNG-tests-1] INFO  TestCases.TC_001_NewUserRegistration - ******Starting Test Case****** 
+2026-06-10 19:58:14 [TestNG-tests-1] INFO  TestCases.TC_001_NewUserRegistration - ******Click on Register button****** 
+2026-06-10 19:58:14 [TestNG-tests-1] INFO  TestCases.TC_001_NewUserRegistration - ******Select Suitable Title****** 
+2026-06-10 19:58:16 [TestNG-tests-1] INFO  TestCases.TC_001_NewUserRegistration - ******Click on New create user****** 
+2026-06-10 19:58:16 [TestNG-tests-1] INFO  TestCases.TC_001_NewUserRegistration - ******Verify Title ****** 
+2026-06-10 19:58:16 [TestNG-tests-1] INFO  TestCases.TC_001_NewUserRegistration - ******Verify Url****** 
+2026-06-10 20:00:48 [TestNG-tests-2] INFO  TestCases.TC_001_NewUserRegistration - ******Starting Test Case****** 
+2026-06-10 20:00:49 [TestNG-tests-2] INFO  TestCases.TC_001_NewUserRegistration - ******Click on Register button****** 
+2026-06-10 20:00:50 [TestNG-tests-2] INFO  TestCases.TC_001_NewUserRegistration - ******Select Suitable Title****** 
+2026-06-10 20:00:55 [TestNG-tests-1] INFO  TestCases.TC_001_NewUserRegistration - ******Starting Test Case****** 
+2026-06-10 20:00:56 [TestNG-tests-2] INFO  TestCases.TC_001_NewUserRegistration - ******Click on New create user****** 
+2026-06-10 20:00:56 [TestNG-tests-2] INFO  TestCases.TC_001_NewUserRegistration - ******Verify Title ****** 
+2026-06-10 20:00:56 [TestNG-tests-2] INFO  TestCases.TC_001_NewUserRegistration - ******Verify Url****** 
+2026-06-10 20:00:56 [TestNG-tests-1] INFO  TestCases.TC_001_NewUserRegistration - ******Click on Register button****** 
+2026-06-10 20:00:56 [TestNG-tests-1] INFO  TestCases.TC_001_NewUserRegistration - ******Select Suitable Title****** 
+2026-06-10 20:00:58 [TestNG-tests-1] INFO  TestCases.TC_001_NewUserRegistration - ******Click on New create user****** 
+2026-06-10 20:00:58 [TestNG-tests-1] INFO  TestCases.TC_001_NewUserRegistration - ******Verify Title ****** 
+2026-06-10 20:00:58 [TestNG-tests-1] INFO  TestCases.TC_001_NewUserRegistration - ******Verify Url****** 
+2026-06-11 14:19:18 [main] INFO  TestCases.Tc_002_LoginTest - ******Login Test Start******
+2026-06-11 14:19:19 [main] INFO  TestCases.Tc_002_LoginTest - ******Login done Successfully******
+2026-06-11 14:19:20 [main] INFO  TestCases.Tc_002_LoginTest - Broker Insurance WebPage text verified successfully
+2026-06-11 14:19:23 [main] INFO  TestCases.TC_001_NewUserRegistration - ******Verify Title ****** 
+2026-06-12 13:15:36 [main] INFO  TestCases.Tc_002_LoginTest - ******Login Test Start******
+2026-06-12 13:15:37 [main] INFO  TestCases.Tc_002_LoginTest - ******Login done Successfully******
+2026-06-12 13:15:37 [main] INFO  TestCases.Tc_002_LoginTest - Broker Insurance WebPage text verified successfully
+2026-06-12 13:15:42 [main] INFO  TestCases.TC_001_NewUserRegistration - ******Starting Test Case****** 
+2026-06-12 13:15:43 [main] INFO  TestCases.TC_001_NewUserRegistration - ******Click on Register button****** 
+2026-06-12 13:15:44 [main] INFO  TestCases.TC_001_NewUserRegistration - ******Select Suitable Title****** 
+2026-06-12 13:15:46 [main] INFO  TestCases.TC_001_NewUserRegistration - ******Click on New create user****** 
+2026-06-12 13:15:46 [main] INFO  TestCases.TC_001_NewUserRegistration - ******Verify Title ****** 
+2026-06-12 13:15:46 [main] INFO  TestCases.TC_001_NewUserRegistration - ******Verify Url****** 
+2026-06-12 13:15:49 [main] INFO  TestCases.Tc_003_logout - *****Test Start******
+2026-06-12 13:15:49 [main] INFO  TestCases.Tc_003_logout - ******Login done Successfully******
+2026-06-12 13:15:50 [main] INFO  TestCases.Tc_003_logout - ******Test Pass Successfully******
+2026-06-12 13:25:32 [main] INFO  TestCases.TC_001_NewUserRegistration - ******Starting Test Case****** 
+2026-06-12 13:25:33 [main] INFO  TestCases.TC_001_NewUserRegistration - ******Click on Register button****** 
+2026-06-12 13:25:33 [main] INFO  TestCases.TC_001_NewUserRegistration - ******Select Suitable Title****** 
+2026-06-12 13:25:35 [main] INFO  TestCases.TC_001_NewUserRegistration - ******Click on New create user****** 
+2026-06-12 13:25:35 [main] INFO  TestCases.TC_001_NewUserRegistration - ******Verify Title ****** 
+2026-06-12 13:25:35 [main] INFO  TestCases.TC_001_NewUserRegistration - ******Verify Url****** 
+2026-06-12 13:28:16 [main] INFO  TestCases.TC_001_NewUserRegistration - ******Starting Test Case****** 
+2026-06-12 13:28:16 [main] INFO  TestCases.TC_001_NewUserRegistration - ******Click on Register button****** 
+2026-06-12 13:28:17 [main] INFO  TestCases.TC_001_NewUserRegistration - ******Select Suitable Title****** 
+2026-06-12 13:28:19 [main] INFO  TestCases.TC_001_NewUserRegistration - ******Click on New create user****** 
+2026-06-12 13:28:19 [main] INFO  TestCases.TC_001_NewUserRegistration - ******Verify Title ****** 
+2026-06-12 13:28:19 [main] INFO  TestCases.TC_001_NewUserRegistration - ******Verify Url****** 
+2026-06-12 13:52:25 [main] INFO  TestCases.TC_001_NewUserRegistration - ******Starting Test Case****** 
+2026-06-12 13:52:26 [main] INFO  TestCases.TC_001_NewUserRegistration - ******Click on Register button****** 
+2026-06-12 13:52:26 [main] INFO  TestCases.TC_001_NewUserRegistration - ******Select Suitable Title****** 
+2026-06-12 13:52:28 [main] INFO  TestCases.TC_001_NewUserRegistration - ******Click on New create user****** 
+2026-06-12 13:52:28 [main] INFO  TestCases.TC_001_NewUserRegistration - ******Verify Title ****** 
+2026-06-12 13:52:28 [main] INFO  TestCases.TC_001_NewUserRegistration - ******Verify Url****** 
+2026-06-12 13:52:31 [main] INFO  TestCases.Tc_002_LoginTest - ******Login Test Start******
+2026-06-12 13:52:32 [main] INFO  TestCases.Tc_002_LoginTest - ******Login done Successfully******
+2026-06-12 13:52:32 [main] INFO  TestCases.Tc_002_LoginTest - Broker Insurance WebPage text verified successfully
+2026-06-12 13:52:35 [main] INFO  TestCases.Tc_003_logout - *****Test Start******
+2026-06-12 13:52:35 [main] INFO  TestCases.Tc_003_logout - ******Login done Successfully******
+2026-06-12 13:52:36 [main] INFO  TestCases.Tc_003_logout - ******Test Pass Successfully******
+2026-06-15 14:28:36 [main] INFO  TestCases.TC_001_NewUserRegistration - ******Starting Test Case****** 
+2026-06-15 14:28:38 [main] INFO  TestCases.TC_001_NewUserRegistration - ******Click on Register button****** 
+2026-06-15 14:28:38 [main] INFO  TestCases.TC_001_NewUserRegistration - ******Select Suitable Title****** 
+2026-06-15 14:28:41 [main] INFO  TestCases.TC_001_NewUserRegistration - ******Click on New create user****** 
+2026-06-15 14:28:41 [main] INFO  TestCases.TC_001_NewUserRegistration - ******Verify Title ****** 
+2026-06-15 14:28:41 [main] INFO  TestCases.TC_001_NewUserRegistration - ******Verify Url****** 
+2026-06-15 14:28:53 [main] INFO  TestCases.Tc_002_LoginTest - ******Login Test Start******
+2026-06-15 14:29:05 [main] INFO  TestCases.Tc_002_LoginTest - ******Login done Successfully******
+2026-06-15 14:29:05 [main] INFO  TestCases.Tc_002_LoginTest - Broker Insurance WebPage text verified successfully
+2026-06-15 14:29:16 [main] INFO  TestCases.Tc_003_logout - *****Test Start******
+2026-06-15 14:29:38 [main] INFO  TestCases.Tc_003_logout - ******Login done Successfully******
+2026-06-15 14:29:40 [main] INFO  TestCases.Tc_003_logout - ******Test Pass Successfully******
+2026-06-15 14:56:17 [main] INFO  TestCases.TC_001_NewUserRegistration - ******Starting Test Case****** 
+2026-06-15 14:56:21 [main] INFO  TestCases.TC_001_NewUserRegistration - ******Click on Register button****** 
+2026-06-15 14:56:21 [main] INFO  TestCases.TC_001_NewUserRegistration - ******Select Suitable Title****** 
+2026-06-15 14:56:28 [main] INFO  TestCases.TC_001_NewUserRegistration - ******Click on New create user****** 
+2026-06-15 14:56:28 [main] INFO  TestCases.TC_001_NewUserRegistration - ******Verify Title ****** 
+2026-06-15 14:56:28 [main] INFO  TestCases.TC_001_NewUserRegistration - ******Verify Url****** 
+2026-06-15 14:56:34 [main] INFO  TestCases.Tc_002_LoginTest - ******Login Test Start******
+2026-06-15 14:56:42 [main] INFO  TestCases.Tc_002_LoginTest - ******Login done Successfully******
+2026-06-15 14:56:42 [main] INFO  TestCases.Tc_002_LoginTest - Broker Insurance WebPage text verified successfully
+2026-06-15 14:56:59 [main] INFO  TestCases.Tc_003_logout - *****Test Start******
+2026-06-15 14:57:12 [main] INFO  TestCases.Tc_003_logout - ******Login done Successfully******
+2026-06-15 14:57:13 [main] INFO  TestCases.Tc_003_logout - ******Test Pass Successfully******
+2026-06-15 15:08:15 [main] INFO  TestCases.TC_001_NewUserRegistration - ******Starting Test Case****** 
+2026-06-15 15:08:18 [main] INFO  TestCases.TC_001_NewUserRegistration - ******Click on Register button****** 
+2026-06-15 15:08:18 [main] INFO  TestCases.TC_001_NewUserRegistration - ******Select Suitable Title****** 
+2026-06-15 15:08:22 [main] INFO  TestCases.TC_001_NewUserRegistration - ******Click on New create user****** 
+2026-06-15 15:08:22 [main] INFO  TestCases.TC_001_NewUserRegistration - ******Verify Title ****** 
+2026-06-15 15:08:22 [main] INFO  TestCases.TC_001_NewUserRegistration - ******Verify Url****** 
+2026-06-15 15:08:27 [main] INFO  TestCases.Tc_002_LoginTest - ******Login Test Start******
+2026-06-15 15:08:28 [main] INFO  TestCases.Tc_002_LoginTest - ******Login done Successfully******
+2026-06-15 15:08:59 [main] INFO  TestCases.Tc_002_LoginTest - Broker Insurance WebPage text verified successfully
+2026-06-15 15:09:13 [main] INFO  TestCases.Tc_003_logout - *****Test Start******
+2026-06-15 15:09:26 [main] INFO  TestCases.Tc_003_logout - ******Login done Successfully******
+2026-06-15 15:09:27 [main] INFO  TestCases.Tc_003_logout - ******Test Pass Successfully******
+2026-06-15 15:10:10 [main] INFO  TestCases.TC_001_NewUserRegistration - ******Starting Test Case****** 
+2026-06-15 15:10:12 [main] INFO  TestCases.TC_001_NewUserRegistration - ******Click on Register button****** 
+2026-06-15 15:10:12 [main] INFO  TestCases.TC_001_NewUserRegistration - ******Select Suitable Title****** 
+2026-06-15 15:10:23 [main] INFO  TestCases.TC_001_NewUserRegistration - ******Click on New create user****** 
+2026-06-15 15:10:23 [main] INFO  TestCases.TC_001_NewUserRegistration - ******Verify Title ****** 
+2026-06-15 15:10:23 [main] INFO  TestCases.TC_001_NewUserRegistration - ******Verify Url****** 
+2026-06-15 15:10:38 [main] INFO  TestCases.Tc_002_LoginTest - ******Login Test Start******
+2026-06-15 15:10:39 [main] INFO  TestCases.Tc_002_LoginTest - ******Login done Successfully******
+2026-06-15 15:10:56 [main] INFO  TestCases.Tc_002_LoginTest - Broker Insurance WebPage text verified successfully
+2026-06-15 15:11:10 [main] INFO  TestCases.Tc_003_logout - *****Test Start******
+2026-06-15 15:11:20 [main] INFO  TestCases.Tc_003_logout - ******Login done Successfully******
+2026-06-15 15:11:21 [main] INFO  TestCases.Tc_003_logout - ******Test Pass Successfully******
+2026-06-15 15:51:08 [TestNG-tests-2] INFO  TestCases.TC_001_NewUserRegistration - ******Starting Test Case****** 
+2026-06-15 15:51:09 [TestNG-tests-2] INFO  TestCases.TC_001_NewUserRegistration - ******Click on Register button****** 
+2026-06-15 15:51:09 [TestNG-tests-2] INFO  TestCases.TC_001_NewUserRegistration - ******Select Suitable Title****** 
+2026-06-15 15:51:11 [TestNG-tests-2] INFO  TestCases.TC_001_NewUserRegistration - ******Click on New create user****** 
+2026-06-15 15:51:11 [TestNG-tests-2] INFO  TestCases.TC_001_NewUserRegistration - ******Verify Title ****** 
+2026-06-15 15:51:11 [TestNG-tests-2] INFO  TestCases.TC_001_NewUserRegistration - ******Verify Url****** 
+2026-06-15 15:51:18 [TestNG-tests-3] INFO  TestCases.TC_001_NewUserRegistration - ******Starting Test Case****** 
+2026-06-15 15:51:18 [TestNG-tests-3] INFO  TestCases.TC_001_NewUserRegistration - ******Click on Register button****** 
+2026-06-15 15:51:18 [TestNG-tests-3] INFO  TestCases.TC_001_NewUserRegistration - ******Select Suitable Title****** 
+2026-06-15 15:51:22 [TestNG-tests-3] INFO  TestCases.TC_001_NewUserRegistration - ******Click on New create user****** 
+2026-06-15 15:51:22 [TestNG-tests-3] INFO  TestCases.TC_001_NewUserRegistration - ******Verify Title ****** 
+2026-06-15 15:51:22 [TestNG-tests-3] INFO  TestCases.TC_001_NewUserRegistration - ******Verify Url****** 
+2026-06-15 15:53:04 [TestNG-tests-3] INFO  TestCases.TC_001_NewUserRegistration - ******Starting Test Case****** 
+2026-06-15 15:53:06 [TestNG-tests-3] INFO  TestCases.TC_001_NewUserRegistration - ******Click on Register button****** 
+2026-06-15 15:53:06 [TestNG-tests-3] INFO  TestCases.TC_001_NewUserRegistration - ******Select Suitable Title****** 
+2026-06-15 15:53:07 [TestNG-tests-2] INFO  TestCases.TC_001_NewUserRegistration - ******Starting Test Case****** 
+2026-06-15 15:53:07 [TestNG-tests-2] INFO  TestCases.TC_001_NewUserRegistration - ******Click on Register button****** 
+2026-06-15 15:53:08 [TestNG-tests-2] INFO  TestCases.TC_001_NewUserRegistration - ******Select Suitable Title****** 
+2026-06-15 15:53:10 [TestNG-tests-2] INFO  TestCases.TC_001_NewUserRegistration - ******Click on New create user****** 
+2026-06-15 15:53:10 [TestNG-tests-2] INFO  TestCases.TC_001_NewUserRegistration - ******Verify Title ****** 
+2026-06-15 15:53:10 [TestNG-tests-2] INFO  TestCases.TC_001_NewUserRegistration - ******Verify Url****** 
+2026-06-15 15:53:10 [TestNG-tests-3] INFO  TestCases.TC_001_NewUserRegistration - ******Click on New create user****** 
+2026-06-15 15:53:10 [TestNG-tests-3] INFO  TestCases.TC_001_NewUserRegistration - ******Verify Title ****** 
+2026-06-15 15:53:10 [TestNG-tests-3] INFO  TestCases.TC_001_NewUserRegistration - ******Verify Url****** 
+2026-06-16 19:42:14 [main] INFO  TestCases.Tc_002_LoginTest - ******Login Test Start******
+2026-06-16 19:42:24 [main] INFO  TestCases.Tc_002_LoginTest - ******Login done Successfully******
+2026-06-16 19:42:24 [main] INFO  TestCases.Tc_002_LoginTest - Broker Insurance WebPage text verified successfully
+2026-06-16 19:42:29 [main] INFO  TestCases.TC_001_NewUserRegistration - ******Starting Test Case****** 
+2026-06-16 19:42:29 [main] INFO  TestCases.TC_001_NewUserRegistration - ******Click on Register button****** 
+2026-06-16 19:42:30 [main] INFO  TestCases.TC_001_NewUserRegistration - ******Select Suitable Title****** 
+2026-06-16 19:42:36 [main] INFO  TestCases.TC_001_NewUserRegistration - ******Click on New create user****** 
+2026-06-16 19:42:36 [main] INFO  TestCases.TC_001_NewUserRegistration - ******Verify Title ****** 
+2026-06-16 19:42:36 [main] INFO  TestCases.TC_001_NewUserRegistration - ******Verify Url****** 
+2026-06-16 19:42:43 [main] INFO  TestCases.Tc_003_logout - *****Test Start******
+2026-06-16 19:42:50 [main] INFO  TestCases.Tc_003_logout - ******Login done Successfully******
+2026-06-16 19:42:51 [main] INFO  TestCases.Tc_003_logout - ******Test Pass Successfully******
+2026-06-16 19:48:54 [TestNG-tests-2] INFO  TestCases.TC_001_NewUserRegistration - ******Starting Test Case****** 
+2026-06-16 19:48:59 [TestNG-tests-2] INFO  TestCases.TC_001_NewUserRegistration - ******Click on Register button****** 
+2026-06-16 19:48:59 [TestNG-tests-2] INFO  TestCases.TC_001_NewUserRegistration - ******Select Suitable Title****** 
+2026-06-16 19:49:20 [TestNG-tests-1] INFO  TestCases.TC_001_NewUserRegistration - ******Starting Test Case****** 
+2026-06-16 19:49:25 [TestNG-tests-1] INFO  TestCases.TC_001_NewUserRegistration - ******Click on Register button****** 
+2026-06-16 19:49:25 [TestNG-tests-2] INFO  TestCases.TC_001_NewUserRegistration - ******Click on New create user****** 
+2026-06-16 19:49:25 [TestNG-tests-2] INFO  TestCases.TC_001_NewUserRegistration - ******Verify Title ****** 
+2026-06-16 19:49:26 [TestNG-tests-2] INFO  TestCases.TC_001_NewUserRegistration - ******Verify Url****** 
+2026-06-16 19:49:27 [TestNG-tests-1] INFO  TestCases.TC_001_NewUserRegistration - ******Select Suitable Title****** 
+2026-06-16 19:49:35 [TestNG-tests-1] INFO  TestCases.TC_001_NewUserRegistration - ******Click on New create user****** 
+2026-06-16 19:49:35 [TestNG-tests-1] INFO  TestCases.TC_001_NewUserRegistration - ******Verify Title ****** 
+2026-06-16 19:49:35 [TestNG-tests-1] INFO  TestCases.TC_001_NewUserRegistration - ******Verify Url****** 
+2026-06-17 13:08:21 [main] INFO  TestCases.Tc_002_LoginTest - ******Login Test Start******
+2026-06-17 13:08:32 [main] INFO  TestCases.Tc_002_LoginTest - ******Login done Successfully******
+2026-06-17 13:08:32 [main] INFO  TestCases.Tc_002_LoginTest - Broker Insurance WebPage text verified successfully
+2026-06-17 13:08:41 [main] INFO  TestCases.TC_001_NewUserRegistration - ******Starting Test Case****** 
+2026-06-17 13:08:42 [main] INFO  TestCases.TC_001_NewUserRegistration - ******Click on Register button****** 
+2026-06-17 13:08:42 [main] INFO  TestCases.TC_001_NewUserRegistration - ******Select Suitable Title****** 
+2026-06-17 13:08:47 [main] INFO  TestCases.TC_001_NewUserRegistration - ******Click on New create user****** 
+2026-06-17 13:08:47 [main] INFO  TestCases.TC_001_NewUserRegistration - ******Verify Title ****** 
+2026-06-17 13:08:47 [main] INFO  TestCases.TC_001_NewUserRegistration - ******Verify Url****** 
+2026-06-17 13:08:58 [main] INFO  TestCases.Tc_003_logout - *****Test Start******
+2026-06-17 13:09:09 [main] INFO  TestCases.Tc_003_logout - ******Login done Successfully******
+2026-06-17 13:09:10 [main] INFO  TestCases.Tc_003_logout - ******Test Pass Successfully******
